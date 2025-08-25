@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissor</title>
+    <link rel="stylesheet" href="rps.css">
+</head>
+<body>
+    <div id="main">
+        <div id="game_name">Rock Paper Scissor</div>
+        <div id="current_result">
+            <p class="p1" id="para1">0</p>
+            <div id="line"></div>
+            <p class="p1" id="para2">0</p>
+        </div>
+        <div id="your_turn">
+            <p class="p2">Your Turn</p>
+            <p class="p2"></p>
+            <p class="p2">Your Turn</p>
+        </div>
+        <div id="players">
+            <div class="p">
+                <input type="text" id="user1" placeholder="Enter your name...">
+                <div class="pictures">
+                    <img class = "img1" id="i1" src="/toxicjoker/projects/project10/pictures/rock.jpg" alt="stone">
+                    <img class = "img1" id="i2" src="/toxicjoker/projects/project10/pictures/paper.jpg" alt="paper">
+                    <img class = "img1" id="i3" src="/toxicjoker/projects/project10/pictures/scissor.jpg" alt="scissor">
+                </div>    
+                <button class= "bu" id="bu1">Click</button>
+            </div>
+            <div class="p">
+                <input type="text" id="user2" placeholder="Enter your name...">
+                <div class="pictures">
+                    <img class = "img1" id="i4" src="/toxicjoker/projects/project10/pictures/rock.jpg" alt="stone">
+                    <img class = "img1" id="i5" src="/toxicjoker/projects/project10/pictures/paper.jpg" alt="paper">
+                    <img class = "img1" id="i6" src="/toxicjoker/projects/project10/pictures/scissor.jpg" alt="scissor">
+                </div>    
+                <button class="bu" id="bu2">Click</button>
+            </div>
+        </div>
+        <div id="result_block">
+            <span id="result">Result Pending</span>
+            <button id="bu3">Reset</button>
+        </div>
+    </div>
+    <script src="./rps.js"></script>
+</body>
+</html>
